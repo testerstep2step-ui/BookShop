@@ -1,0 +1,374 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+    color: brown;
+    font-family: "Montserrat Alternates";
+    text-decoration: none;
+}
+body{
+    background-color: #1e1e1e;
+}
+.container{
+    width: 1200px;
+    margin: 0 auto;
+}
+#header{
+    background-color: #1e1e1e;
+    border-bottom: 1px solid gray;
+    padding: 20px 0;
+}
+#header a{
+    font-size: 18px;
+}
+#header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#heder .logo{
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+#header .links{
+    display: flex;
+    gap: 20px;
+}
+#header .entryes{
+    display: flex;
+    gap: 20px;
+}
+#header .entryes .btn{
+    padding: 16px;
+    border: 1px solid red;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: 0.3 ease;
+}
+#header .entryes .login{
+    background-color: orangered;
+}
+#header .entryes .register{
+    background-color: orangered;
+}
+
+#header .entryes .login:hover{
+    background-color: orangered;
+    color:#fff 
+}
+
+#header .entryes .register:hover{
+    background-color: #e64a19;
+}
+#header .links a{
+    transition: 0.2 ease;
+}
+#header .links a:hover, #header .links a.active{
+    color:orangered;
+
+}
+#welcome{
+    height: 600px;
+    background:linear-gradient(#1e1e1ea8, rgba(0, 0, 0, 0.466)),url(./80fa8448f04b90136bb359548c27a63d.jpg);
+    background-size: cover;
+    background-position: bottom;
+
+}
+#welcome .container{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 32px;
+}
+#welcome h1{
+    font-weight: 900;
+    font-size: 56px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.589);
+    letter-spacing: 2px;
+}
+#welcome p{
+    font-weight: 400;
+    font-size: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.589);
+    color: #fff;
+    text-align: center;
+}
+#welcome .go-to{
+    padding: 20px;
+    background-color: #e64a19;
+    border-radius: 5px;
+    margin-top:16px;
+    transition: .3s ease;
+}
+#welcome .go-to:hover{
+    background-color: #e64a19;
+}
+#product h2{
+    padding: 32px 0;
+    margin: 32px 0;
+    font-size: 24px;
+    text-align: center;
+}
+#product .product-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+    width: 100%;
+}
+#products{
+    background-color: #121212;
+    padding-bottom: 40px;
+}
+#product .product-card{
+    width: 100%;
+    background-color: #1e1e1e;
+    border: 2px solid #333;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: .3s ease;
+}
+#product .product-img img{
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+    transition: .3s ease;
+}
+#product .product-card{
+    background-color: #121212;
+    border-radius: 10px;
+    overflow: hidden;
+    
+}
+#product .product-img{
+    width: 100%;
+    background-color: rgb(194, 122, 122);
+    overflow: hidden;
+    transition: .3s ease;
+}
+#product .product-card h3{
+    padding: 20px 0;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+#product .product-card p {
+    text-align: center;
+    font-size: 20px;
+    color: #e64a19;
+    font-weight: 900;
+}
+#product .product-card button{
+    background-color: #333;
+    font-weight: 900;
+    font-size: 18px;
+    width: 100%;
+    padding: 10px 0;
+    border:  none;
+    cursor: pointer;
+    margin-top: 20px;
+    border-radius: 5px;
+    transition: ease .3s;
+}
+#product .product-card button:hover{
+    border: 2px solid #e64a19;
+}
+#product .product-card .product-info{
+    padding: 0 10px 16px 10px;
+}
+#product .product-card button img{
+    transition:  scale(1.1);
+}
+#team{
+    background-color: #1e1e1e;
+    padding: 40px 0;
+}
+#team h2{
+     padding: 32px 0;
+    text-align: center;
+    padding-bottom: 24px;
+}
+#team p{
+    font-size: 18px;
+    text-align: center;
+    padding-bottom: 32px;
+    color: #aaaaaa;
+}
+#team h2::after{
+    display: block;
+    content: "";
+    height: 4px;
+    background: #e64a19;
+    margin: 20px auto 0;
+}
+#team .team-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+#team .team-card{
+    background-color: #252525;
+    border-radius: 10px;
+    border: #333;
+    transition:  .3 ease;
+}
+#team .team-card{
+    border: 2px solid #e64a19;
+}
+#team .team-ing{
+    overflow: hidden;
+}
+#team .team-img img{
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+    transition: .3s ease;
+    filter: grayscale(0.5);
+}
+#team .team-card:hover img{
+    transform: scale(1.1);
+    filter: grayscale(0.5);
+}
+#team .team-card .team-info{
+    padding: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 12px;
+}
+#gallery .grid-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 300px);
+    gap: 16px;
+}
+#gallery .out-img{
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    background-color: 10px;
+    cursor: pointer;
+    position: relative;
+}
+#gallery .out-img h4{
+    position: absolute;
+    z-index: 1000;
+    padding: 16px;
+    bottom: 0px;
+    background: #1e1e1ea8;
+    width: 100%;
+    color: #f78563d8;
+}
+#gallery .large{
+    grid-column:  span 2;
+    grid-row: span 1;
+}
+#gallery img{
+    width: 100%;
+    height:  100%;
+    object-fit: cover;
+    transition: .5s;
+}
+#gallery .out-img:hover img{
+    scale:1.2;
+}
+#gallery{
+    padding: 32px 0;
+    text-align:  center;
+    font-size:  32px;
+}
+#gallery h2{
+    padding-bottom: 24px;
+    font-size: 32px;
+}
+#sale .card-sale{
+    background-color: #e64a19;
+    border-radius: 16px;
+    display: flex;
+    overflow: hidden;
+}
+#salle .right, #sale .left{
+    width: 50%;
+
+}
+#sale .right img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#sale .left{
+    padding: 40px;
+}
+#sale .tab{
+    width: 100%;
+    padding: 8px;
+    font-size: 14px;
+    text-transform: uppercase;
+    background-color: #121212;
+    border-radius: 100px;
+}
+#sale .tap h3{
+    font-size:14px;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+#sale h2{
+    font-size: 40px;
+    text-transform: uppercase;
+    margin-top: 32px 0;
+}
+#sale p{
+    font-size: 20px;
+    color: #aaaaaa;
+}
+#sale .time{
+    display:flex;
+    gap: 16px;
+    margin: 32px 0;
+}
+#sale .time .card{
+    text-align: center;
+    background-color: #fa844e7a;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+#sale .time .card h4{
+    font-size: 30px;
+}
+#sale button{
+    width: 100%;
+    padding: 16px 0;
+    text-align: center;
+    border-radius: 5px;
+    border: none;
+    color: #1e1e1e;
+    background-color: brown;
+    font-size: 18px;
+    transition: .3s;
+    box-shadow: 0 5px 15px #00000044;
+}
+#sale button:hover{
+    background-color:rgb(235, 235, 235);
+    transform: translate(-4px);
+}
+#footer{
+    padding: 32px 0;
+    background: #111;
+    border-top: 1px solid #333;
+    margin-top: 40px;
+}
+#footer .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#footer .container .links{
+    display: flex;
+    gap: 8px;
+}
